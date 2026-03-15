@@ -1,0 +1,26 @@
+{
+  "logoUrl": "/uploads/1756407143050-zv00ki-website.png",
+  "logoWidth": 200,
+  "logoHeight": 40,
+  "banners": [
+    {
+      "id": "1",
+      "desktopImageUrl": "/uploads/1758982948959-kqr0o7-e542cc6a-e3dc-4e3d-bb93-b3b9901a6ec6.png",
+      "mobileImageUrl": "/uploads/1758982965990-oea1ma-e542cc6a-e3dc-4e3d-bb93-b3b9901a6ec6.png",
+      "href": "/products"
+    },
+    {
+      "id": "banner-1758982915720-0.21100133856108616",
+      "desktopImageUrl": "/uploads/1758983002397-lzirxf-da274600-8014-4233-808f-a8c73f73545c.webp",
+      "mobileImageUrl": "/uploads/1758983007547-q2gd1c-da274600-8014-4233-808f-a8c73f73545c.webp",
+      "href": ""
+    }
+  ],
+  "tvBannerUrl": "/uploads/1758982172526-y014md-08302acf-a36d-4a36-b15b-ab1524558886.png",
+  "refrigeratorBannerUrl": "/uploads/1758982789366-kskr8j-da274600-8014-4233-808f-a8c73f73545c.webp",
+  "plan_6_month_markup": 20,
+  "plan_9_month_markup": 30,
+  "plan_12_month_markup": 40,
+  "advance_percentage": 30,
+  "heroBannerUrl": "https://backend.qistbazaar.pk/public/sliderImages/sliderImage_1751958016536.jpg"
+}

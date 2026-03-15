@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Samsung",
+    "image": "https://img.icons8.com/color/512/samsung.png"
+  },
+  {
+    "id": 2,
+    "name": "Infinix",
+    "image": "https://crystalpng.com/wp-content/uploads/2025/05/infinix-logo.png"
+  },
+  {
+    "id": 3,
+    "name": "Xiaomi",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Xiaomi_logo_%282021-%29.svg/1200px-Xiaomi_logo_%282021-%29.svg.png"
+  },
+  {
+    "id": 4,
+    "name": "Oppo",
+    "image": "https://static.vecteezy.com/system/resources/previews/054/650/848/non_2x/oppo-logo-rounded-oppo-logo-free-png.png"
+  },
+  {
+    "id": 5,
+    "name": "Vivo",
+    "image": "https://crystalpng.com/wp-content/uploads/2025/05/vivo-logo.png"
+  },
+  {
+    "id": 6,
+    "name": "Tecno",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVVtWiLfa0_b6CoocQEzBCyVrMFw5RckglU4PQajcu5-RC8mfGmGJUmwBzmTEfCAHk8AE&usqp=CAU"
+  },
+  {
+    "id": 7,
+    "name": "Apple",
+    "image": "/uploads/1756405944876-mk5ux8-icons8-apple-100.png"
+  }
+]

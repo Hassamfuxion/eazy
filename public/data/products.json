@@ -1,0 +1,1807 @@
+[
+  {
+    "id": 1,
+    "name": "Samsung Galaxy A54",
+    "description": "A powerful and stylish smartphone with a stunning display and long-lasting battery. Perfect for everyday use and capturing amazing photos.",
+    "category": "Mobiles",
+    "brand": "Samsung",
+    "image": "https://images.samsung.com/is/image/samsung/p6pim/pk/sm-a546ezkcpkd/gallery/pk-galaxy-a54-5g-sm-a546-sm-a546ezkcpkd-538125066?$684_547_PNG$",
+    "price": 110000,
+    "featured": true,
+    "inStock": true,
+    "specifications": {}
+  },
+  {
+    "id": 2,
+    "name": "Infinix Note 30 Pro",
+    "description": "Experience lightning-fast charging and a vibrant AMOLED display. The Note 30 Pro is designed for power users who demand the best.",
+    "category": "Mobiles",
+    "brand": "Infinix",
+    "image": "https://media.wisemarket.com.pk/variant/inventory_58670.webp",
+    "price": 65000,
+    "featured": true,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.67-inch AMOLED",
+      "Processor": "MediaTek Helio G99",
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Main Camera": "108MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Xiaomi Redmi Note 12",
+    "description": "A reliable and affordable smartphone that doesn't compromise on features. Enjoy a smooth experience with its high-refresh-rate display.",
+    "category": "Mobiles",
+    "brand": "Xiaomi",
+    "image": "https://inovi.pk/wp-content/uploads/2023/11/not12pro-600x600.jpg",
+    "price": 48000,
+    "featured": true,
+    "specifications": {
+      "Display": "6.67-inch AMOLED",
+      "Processor": "Snapdragon 685",
+      "RAM": "6GB",
+      "Storage": "128GB",
+      "Main Camera": "50MP",
+      "Battery": "5000mAh"
+    },
+    "inStock": true
+  },
+  {
+    "id": 4,
+    "name": "Oppo F21 Pro",
+    "description": "Capture stunning portraits with the F21 Pro's advanced camera system. Its unique fiberglass-leather design is sure to turn heads.",
+    "category": "Mobiles",
+    "brand": "Oppo",
+    "image": "https://mobileya.pk/wp-content/uploads/2022/06/oppo-f21-5g.jpg.webp",
+    "price": 75000,
+    "featured": true,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.43-inch AMOLED",
+      "Processor": "Snapdragon 680",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "64MP",
+      "Battery": "4500mAh"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Hisense 55-inch U6K ULED TV",
+    "description": "Quantum Dot Colour for over a billion shades. Full Array Local Dimming for deeper blacks and brighter whites. Experience incredible detail with Dolby Vision HDR.",
+    "category": "TVs",
+    "brand": "none",
+    "image": "https://www.hisense.com.my/wp-content/uploads/2023/08/U6KPRO-front.png",
+    "price": 145000,
+    "featured": false,
+    "specifications": {
+      "Display": "55-inch ULED 4K",
+      "Refresh Rate": "60Hz",
+      "HDR": "Dolby Vision, HDR10+",
+      "Smart TV": "Google TV"
+    },
+    "inStock": true
+  },
+  {
+    "id": 6,
+    "name": "Dawlance DWT 260 S LVS+ Top Load Washing Machine",
+    "description": "A reliable top-load washing machine with a capacity of 10kg. Features multiple wash programs and a durable design for everyday laundry.",
+    "category": "ACs",
+    "brand": "none",
+    "image": "https://mns.com.pk/wp-content/uploads/2021/11/Daw-260S-LVS-mns.webp",
+    "price": 72000,
+    "featured": false,
+    "specifications": {
+      "Capacity": "10 KG",
+      "Type": "Top Load Automatic",
+      "Voltage": "Low Voltage Start-up",
+      "Warranty": "10 Years Motor"
+    },
+    "inStock": true
+  },
+  {
+    "id": 7,
+    "name": "Haier HDF-325H Chest Freezer",
+    "description": "Keep your food frozen for longer with this efficient chest freezer. Offers a spacious 325-liter capacity and super-fast freezing.",
+    "category": "Refrigerators",
+    "brand": "none",
+    "image": "https://d1iv6qgcmtzm6l.cloudfront.net/products/lg_8ALTeQ7rR1cdo0jDwHBea5K1t9C8mhVeh5DWM9O0.jpg",
+    "price": 85000,
+    "featured": false,
+    "specifications": {
+      "Capacity": "325 Liters",
+      "Type": "Chest Freezer",
+      "Cooling": "Direct Cool",
+      "Refrigerant": "R600a"
+    },
+    "inStock": true
+  },
+  {
+    "id": 8,
+    "name": "Philips HD1172 Dry Iron",
+    "description": "A classic dry iron that is built to last. Its non-stick soleplate ensures smooth gliding on all fabrics.",
+    "category": "Irons",
+    "brand": "none",
+    "image": "https://media.naheed.pk/catalog/product/cache/ff36c7bc52e2e5dbc63cd67fba513679/1/0/1064888-2.jpg",
+    "price": 5500,
+    "featured": false,
+    "specifications": {
+      "Type": "Dry Iron",
+      "Soleplate": "Non-stick",
+      "Power": "1000 W",
+      "Cord Length": "1.9 m"
+    },
+    "inStock": true
+  },
+  {
+    "id": 9,
+    "name": "Dell UltraSharp U2723QE Monitor",
+    "description": "A 27-inch 4K UHD monitor with stunning color accuracy and USB-C connectivity. Ideal for creative professionals and multitasking.",
+    "category": "Monitors",
+    "brand": "none",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROyjimVANwTAeySuZ_9hPXCvyxur80uvXuLA&s",
+    "price": 180000,
+    "featured": false,
+    "specifications": {
+      "Screen Size": "27-inch",
+      "Resolution": "4K UHD (3840 x 2160)",
+      "Panel Type": "IPS Black",
+      "Connectivity": "HDMI, DisplayPort, USB-C"
+    },
+    "inStock": true
+  },
+  {
+    "id": 10,
+    "name": "Samsung Galaxy S23 Ultra",
+    "description": "The ultimate smartphone experience with a pro-grade camera, powerful performance, and an integrated S Pen for productivity.",
+    "category": "Mobiles",
+    "brand": "Samsung",
+    "image": "https://inovi.pk/wp-content/uploads/2023/11/Samsung-S23-Ultra-600x600.jpg",
+    "price": 320000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {}
+  },
+  {
+    "id": 11,
+    "name": "Samsung Galaxy Z Fold 5",
+    "description": "Unfold a massive screen for a tablet-like experience. The Z Fold 5 is the pinnacle of foldable technology.",
+    "category": "Mobiles",
+    "brand": "Samsung",
+    "image": "https://bnwcollections.com/uploads/products/1694504051Samsung%20Galaxy%20Z%20Fold%205%20Smartphone-bnw_11zon.webp",
+    "price": 450000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {}
+  },
+  {
+    "id": 12,
+    "name": "Samsung Galaxy A73",
+    "description": "A well-rounded mid-range phone with a 108MP camera, smooth 120Hz display, and water resistance.",
+    "category": "Mobiles",
+    "brand": "Samsung",
+    "image": "https://images.samsung.com/is/image/samsung/p6pim/pk/feature/164106918/pk-feature---532683453?$FB_TYPE_A_JPG$",
+    "price": 105000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {}
+  },
+  {
+    "id": 13,
+    "name": "Samsung Galaxy A34",
+    "description": "Awesome design, awesome camera, awesome screen. The Galaxy A34 delivers a great experience at an affordable price.",
+    "category": "Mobiles",
+    "brand": "Samsung",
+    "image": "https://rptech.qa/cdn/shop/files/a34-1_31e54012-c9d1-4868-96ed-bceaddce542e.jpg?v=1719058680",
+    "price": 85000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.6-inch Super AMOLED",
+      "Processor": "Mediatek Dimensity 1080",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "48MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 14,
+    "name": "Samsung Galaxy A24",
+    "description": "A large, vibrant display and a capable camera system make the A24 a great choice for entertainment on the go.",
+    "category": "Mobiles",
+    "brand": "Samsung",
+    "image": "https://static-01.daraz.pk/p/e4dd7ecc8a21d6137658d629b594a190.jpg",
+    "price": 60000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.5-inch Super AMOLED",
+      "Processor": "Mediatek Helio G99",
+      "RAM": "6GB",
+      "Storage": "128GB",
+      "Main Camera": "50MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 15,
+    "name": "Samsung Galaxy S24",
+    "description": "Discover the power of Galaxy AI. The S24 offers cutting-edge features in a sleek and compact design.",
+    "category": "Mobiles",
+    "brand": "Samsung",
+    "image": "https://images.samsung.com/pk/smartphones/galaxy-s24-ultra/images/galaxy-s24-ultra-highlights-color-titanium-gray-back-mo.jpg?imbypass=true",
+    "price": 280000,
+    "featured": false,
+    "inStock": false,
+    "specifications": {
+      "Display": "6.2-inch Dynamic AMOLED 2X",
+      "Processor": "Exynos 2400",
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Main Camera": "50MP",
+      "Battery": "4000mAh"
+    }
+  },
+  {
+    "id": 16,
+    "name": "Samsung Galaxy A14",
+    "description": "A budget-friendly option with a large screen and a triple-camera setup for versatile photography.",
+    "category": "Mobiles",
+    "brand": "Samsung",
+    "image": "https://static-01.daraz.pk/p/5a807c48f45eef4773b7e26d1ec74104.jpg",
+    "price": 45000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.6-inch PLS LCD",
+      "Processor": "Mediatek Helio G80",
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Main Camera": "50MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 17,
+    "name": "Samsung Galaxy M33",
+    "description": "A powerhouse with a massive 6000mAh battery and a 120Hz display, perfect for gaming and media consumption.",
+    "category": "Mobiles",
+    "brand": "Samsung",
+    "image": "https://images.samsung.com/is/image/samsung/p6pim/in/feature/164133469/in-feature-galaxy-m33-5g-6gb-ram-533006035?$FB_TYPE_A_MO_JPG$",
+    "price": 70000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.6-inch TFT LCD",
+      "Processor": "Exynos 1280",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "50MP",
+      "Battery": "6000mAh"
+    }
+  },
+  {
+    "id": 18,
+    "name": "Samsung Galaxy S22",
+    "description": "A compact flagship with a professional-grade camera and a powerful processor, all in a sleek and durable design.",
+    "category": "Mobiles",
+    "brand": "Samsung",
+    "image": "https://images.samsung.com/pk/smartphones/galaxy-s22/buy/S22_S22plus_AnimatedKV_Thumbnail_MO.jpg?imbypass=true",
+    "price": 190000,
+    "featured": false,
+    "inStock": false,
+    "specifications": {
+      "Display": "6.1-inch Dynamic AMOLED 2X",
+      "Processor": "Snapdragon 8 Gen 1",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "50MP",
+      "Battery": "3700mAh"
+    }
+  },
+  {
+    "id": 19,
+    "name": "Samsung Galaxy S21 FE",
+    "description": "The Fan Edition is back with pro-grade features, a stunning display, and a design that expresses your style.",
+    "category": "Mobiles",
+    "brand": "Samsung",
+    "image": "https://www.gizmochina.com/wp-content/uploads/2021/09/Samsung-Galaxy-S21-FE-user-manual.jpeg",
+    "price": 130000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.4-inch Dynamic AMOLED 2X",
+      "Processor": "Snapdragon 888 5G",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "12MP",
+      "Battery": "4500mAh"
+    }
+  },
+  {
+    "id": 20,
+    "name": "Samsung Galaxy F13",
+    "description": "Show off your style with this entry-level smartphone featuring a large HD+ display and a long-lasting battery.",
+    "category": "Mobiles",
+    "brand": "Samsung",
+    "image": "https://images.samsung.com/is/image/samsung/p6pim/in/feature/others/in-feature-galaxy%C2%A0f13-4gb-532879295?$FB_TYPE_A_MO_JPG$",
+    "price": 38000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.6-inch PLS LCD",
+      "Processor": "Exynos 850",
+      "RAM": "4GB",
+      "Storage": "64GB",
+      "Main Camera": "50MP",
+      "Battery": "6000mAh"
+    }
+  },
+  {
+    "id": 21,
+    "name": "Samsung Galaxy M14 5G",
+    "description": "Experience 5G connectivity with a massive battery and a capable triple-camera system.",
+    "category": "Mobiles",
+    "brand": "Samsung",
+    "image": "https://img.global.news.samsung.com/in/wp-content/uploads/2023/04/15576_Galaxy-M14_KV_3000x2000-e1682666017687.jpg",
+    "price": 55000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.6-inch PLS LCD",
+      "Processor": "Exynos 1330",
+      "RAM": "6GB",
+      "Storage": "128GB",
+      "Main Camera": "50MP",
+      "Battery": "6000mAh"
+    }
+  },
+  {
+    "id": 22,
+    "name": "Samsung Galaxy A04s",
+    "description": "An affordable smartphone with a 90Hz display, 50MP main camera, and a large battery.",
+    "category": "Mobiles",
+    "brand": "Samsung",
+    "image": "https://rukminim2.flixcart.com/image/480/640/xif0q/mobile/2/3/l/-original-imaghufztdajgs3k.jpeg?q=90",
+    "price": 35000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.5-inch PLS LCD",
+      "Processor": "Exynos 850",
+      "RAM": "4GB",
+      "Storage": "64GB",
+      "Main Camera": "50MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 23,
+    "name": "Samsung Galaxy Z Flip 4",
+    "description": "A stylish and compact foldable phone that fits perfectly in your pocket. Capture photos from new angles with FlexCam.",
+    "category": "Mobiles",
+    "brand": "Samsung",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlW55svRpEnMoU8r8EOaiUU94neZD3dFiZVw&s",
+    "price": 250000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Main Display": "6.7-inch Foldable Dynamic AMOLED 2X",
+      "Cover Display": "1.9-inch Super AMOLED",
+      "Processor": "Snapdragon 8+ Gen 1",
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Battery": "3700mAh"
+    }
+  },
+  {
+    "id": 24,
+    "name": "Infinix Zero 30 5G",
+    "description": "Create stunning vlogs with the 50MP front camera that records in 4K. A premium design with a curved AMOLED display.",
+    "category": "Mobiles",
+    "brand": "Infinix",
+    "image": "https://images.priceoye.pk/infinix-zero-30-5g-pakistan-priceoye-4nz46-500x500.webp",
+    "price": 99000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.78-inch AMOLED, 144Hz",
+      "Processor": "Mediatek Dimensity 8020",
+      "RAM": "12GB",
+      "Storage": "256GB",
+      "Front Camera": "50MP 4K",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 25,
+    "name": "Infinix GT 10 Pro",
+    "description": "Designed for gamers with its unique cyber-mech design and powerful performance for a smooth gaming experience.",
+    "category": "Mobiles",
+    "brand": "Infinix",
+    "image": "https://global.pro.infinixmobility.com/media/wysiwyg/x6739_gt10pro_base4.png",
+    "price": 75000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.67-inch AMOLED, 120Hz",
+      "Processor": "Mediatek Dimensity 8050",
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Main Camera": "108MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 26,
+    "name": "Infinix Hot 30",
+    "description": "An entry-level gaming phone with a large high-refresh-rate display and ample storage.",
+    "category": "Mobiles",
+    "brand": "Infinix",
+    "image": "https://spec.pk/wp-content/uploads/2023/09/Infinix-Hot-30-5G.jpg",
+    "price": 38000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.78-inch IPS LCD, 90Hz",
+      "Processor": "Mediatek Helio G88",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "50MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 27,
+    "name": "Infinix Smart 7",
+    "description": "A budget-friendly smartphone with a large display and a massive 6000mAh battery for all-day use.",
+    "category": "Mobiles",
+    "brand": "Infinix",
+    "image": "https://rakistandukan.pk/wp-content/uploads/2023/08/Infinix-Smart-7-2.jpg",
+    "price": 28000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.6-inch IPS LCD",
+      "Processor": "Mediatek Helio A22",
+      "RAM": "4GB",
+      "Storage": "64GB",
+      "Main Camera": "13MP",
+      "Battery": "6000mAh"
+    }
+  },
+  {
+    "id": 28,
+    "name": "Infinix Note 12 VIP",
+    "description": "Features 120W Hyper Charge that powers up your device in minutes, and a stunning 120Hz AMOLED display.",
+    "category": "Mobiles",
+    "brand": "Infinix",
+    "image": "https://global.pro.infinixmobility.com/media/wysiwyg/x672_note12vip_base4.png",
+    "price": 65000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.7-inch AMOLED, 120Hz",
+      "Processor": "Mediatek Helio G96",
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Main Camera": "108MP",
+      "Battery": "4500mAh"
+    }
+  },
+  {
+    "id": 29,
+    "name": "Infinix Hot 20s",
+    "description": "A powerful gaming phone with the Helio G96 processor and a 120Hz display for an ultra-smooth experience.",
+    "category": "Mobiles",
+    "brand": "Infinix",
+    "image": "https://media.wisemarket.com.pk/mobile-app/detail/product/infinix-hot-20s-30.webp",
+    "price": 40000,
+    "featured": false,
+    "inStock": false,
+    "specifications": {
+      "Display": "6.78-inch IPS LCD, 120Hz",
+      "Processor": "Mediatek Helio G96",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "50MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 30,
+    "name": "Infinix Zero X Pro",
+    "description": "Capture the moon and stars with the 60X periscope zoom. A powerful camera phone for aspiring photographers.",
+    "category": "Mobiles",
+    "brand": "Infinix",
+    "image": "https://cdn-files.kimovil.com/default/0006/48/thumb_547794_default_big.jpeg",
+    "price": 49000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.67-inch AMOLED, 120Hz",
+      "Processor": "Mediatek Helio G95",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "108MP",
+      "Battery": "4500mAh"
+    }
+  },
+  {
+    "id": 31,
+    "name": "Infinix Note 11 Pro",
+    "description": "A large display and a powerful processor make this a great device for gaming and multitasking.",
+    "category": "Mobiles",
+    "brand": "Infinix",
+    "image": "https://www.lillyexpress.com/public/uploads/all/Swn3Uk5YrUkmAGKZbb38hexuvtOzwarlkW9NjdrE.jpg",
+    "price": 36000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.95-inch IPS LCD, 120Hz",
+      "Processor": "Mediatek Helio G96",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "64MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 32,
+    "name": "Infinix Hot 12 Play",
+    "description": "Enjoy endless entertainment with a massive 6000mAh battery and a large 90Hz display.",
+    "category": "Mobiles",
+    "brand": "Infinix",
+    "image": "https://bnwcollections.com/uploads/products/1701754177Infinix%20Hot%2012%20Play-bnw_11zon.webp",
+    "price": 30000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.82-inch IPS LCD, 90Hz",
+      "Processor": "Mediatek Helio G35",
+      "RAM": "4GB",
+      "Storage": "64GB",
+      "Main Camera": "13MP",
+      "Battery": "6000mAh"
+    }
+  },
+  {
+    "id": 33,
+    "name": "Infinix Zero 8",
+    "description": "A stylish phone with a unique diamond glass design and a 90Hz smooth display.",
+    "category": "Mobiles",
+    "brand": "Infinix",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7tbaMfEBQofqW1U6f-o4cPVggJsghr7MygA&s",
+    "price": 35000,
+    "featured": false,
+    "inStock": false,
+    "specifications": {
+      "Display": "6.85-inch IPS LCD, 90Hz",
+      "Processor": "Mediatek Helio G90T",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "64MP",
+      "Battery": "4500mAh"
+    }
+  },
+  {
+    "id": 34,
+    "name": "Infinix Smart 6 HD",
+    "description": "An affordable smartphone with a large HD+ display, perfect for daily tasks and media viewing.",
+    "category": "Mobiles",
+    "brand": "Infinix",
+    "image": "https://images.priceoye.pk/infinix-smart-6-hd-pakistan-priceoye-xd283-270x270.webp",
+    "price": 22000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.6-inch IPS LCD",
+      "Processor": "Unisoc SC9863A",
+      "RAM": "2GB",
+      "Storage": "32GB",
+      "Main Camera": "8MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 35,
+    "name": "Infinix Hot 11 Play",
+    "description": "Power through your day with a massive 6000mAh battery and a cinematic 6.82-inch display.",
+    "category": "Mobiles",
+    "brand": "Infinix",
+    "image": "https://www.winstore.pk/cdn/shop/products/qTW4Kup8I7_4c22a8c9-913a-4a4e-857d-b407ff7d0706.jpg?v=1655975290",
+    "price": 27000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.82-inch IPS LCD",
+      "Processor": "Mediatek Helio G35",
+      "RAM": "4GB",
+      "Storage": "64GB",
+      "Main Camera": "13MP",
+      "Battery": "6000mAh"
+    }
+  },
+  {
+    "id": 36,
+    "name": "Infinix Hot 10i",
+    "description": "A reliable phone for everyday use, featuring a 6000mAh battery and a Mediatek Helio G25 processor.",
+    "category": "Mobiles",
+    "brand": "Infinix",
+    "image": "https://uztech.pk/wp-content/uploads/2023/09/Untitled-design-6-1200x1200.png",
+    "price": 21000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.52-inch IPS LCD",
+      "Processor": "Mediatek Helio G25",
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Main Camera": "13MP",
+      "Battery": "6000mAh"
+    }
+  },
+  {
+    "id": 37,
+    "name": "Infinix Note 10 Pro",
+    "description": "A powerful mid-ranger with a huge 90Hz display and the Helio G95 gaming processor.",
+    "category": "Mobiles",
+    "brand": "Infinix",
+    "image": "https://whatsmobile.com.pk/wp-content/uploads/2022/03/Untitled-design-1-1.png",
+    "price": 32000,
+    "featured": false,
+    "inStock": false,
+    "specifications": {
+      "Display": "6.95-inch IPS LCD, 90Hz",
+      "Processor": "Mediatek Helio G95",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "64MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 38,
+    "name": "Xiaomi 13 Pro",
+    "description": "Co-engineered with Leica, this phone features a professional optical lens for stunning photography. A true flagship experience.",
+    "category": "Mobiles",
+    "brand": "Xiaomi",
+    "image": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-note-13-pro/m/46f40b1ac9e4e9c3228dc89ee3d12c0e.jpg",
+    "price": 230000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.73-inch LTPO AMOLED, 120Hz",
+      "Processor": "Snapdragon 8 Gen 2",
+      "RAM": "12GB",
+      "Storage": "256GB",
+      "Main Camera": "50.3MP (Leica lens)",
+      "Battery": "4820mAh"
+    }
+  },
+  {
+    "id": 39,
+    "name": "Xiaomi Redmi Note 11 Pro",
+    "description": "A powerful mid-ranger with a 108MP main camera, 120Hz AMOLED display, and 67W fast charging.",
+    "category": "Mobiles",
+    "brand": "Xiaomi",
+    "image": "https://rakistan.pk/wp-content/uploads/2022/09/Xiaomi-Redmi-Note-11-Star-Blue-1.png",
+    "price": 55000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.67-inch Super AMOLED, 120Hz",
+      "Processor": "Mediatek Helio G96",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "108MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 40,
+    "name": "Xiaomi Poco X5 Pro 5G",
+    "description": "Experience speed and power with the Snapdragon 778G 5G processor and a vibrant Flow AMOLED display.",
+    "category": "Mobiles",
+    "brand": "Xiaomi",
+    "image": "https://static-01.daraz.pk/p/3a3780b9d993b69f742d131db851f89c.jpg",
+    "price": 80000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.67-inch AMOLED, 120Hz",
+      "Processor": "Snapdragon 778G 5G",
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Main Camera": "108MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 41,
+    "name": "Xiaomi Redmi 12C",
+    "description": "A budget-friendly device with a powerful Helio G85 processor and a large 50MP main camera.",
+    "category": "Mobiles",
+    "brand": "Xiaomi",
+    "image": "https://www.electrogas.pk/cdn/shop/files/Xiaomi-Redmi-12C-128GB-Built-in-4GB-RAM-1_037951ab-5bbe-4202-97e9-6f83adb7475c.jpg?v=1725444928",
+    "price": 32000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.71-inch IPS LCD",
+      "Processor": "Mediatek Helio G85",
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Main Camera": "50MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 42,
+    "name": "Xiaomi 12T",
+    "description": "Create mega moments with a 108MP pro-grade camera and super-fast 120W HyperCharge technology.",
+    "category": "Mobiles",
+    "brand": "Xiaomi",
+    "image": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-12t/m/img10-1.jpg",
+    "price": 120000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.67-inch AMOLED, 120Hz",
+      "Processor": "Mediatek Dimensity 8100-Ultra",
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Main Camera": "108MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 43,
+    "name": "Xiaomi Redmi A2+",
+    "description": "An entry-level smartphone with a clean Android experience, long battery life, and a stylish textured back design.",
+    "category": "Mobiles",
+    "brand": "Xiaomi",
+    "image": "https://m.media-amazon.com/images/I/815V9Wrq1-L.jpg",
+    "price": 25000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.52-inch IPS LCD",
+      "Processor": "Mediatek Helio G36",
+      "RAM": "3GB",
+      "Storage": "64GB",
+      "Main Camera": "8MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 44,
+    "name": "Xiaomi Redmi Note 10 Pro",
+    "description": "The 108MP Voyager. A classic mid-range phone with a stunning AMOLED display and solid performance.",
+    "category": "Mobiles",
+    "brand": "Xiaomi",
+    "image": "https://i01.appmifile.com/webfile/globalimg/products/m/redmi-note-10-pro/overview16-s3.jpg",
+    "price": 50000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.67-inch AMOLED, 120Hz",
+      "Processor": "Snapdragon 732G",
+      "RAM": "6GB",
+      "Storage": "128GB",
+      "Main Camera": "108MP",
+      "Battery": "5020mAh"
+    }
+  },
+  {
+    "id": 45,
+    "name": "Xiaomi Poco M5",
+    "description": "A performance-focused budget phone with the Helio G99 processor and a 90Hz DynamicSwitch display.",
+    "category": "Mobiles",
+    "brand": "Xiaomi",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFLNnopFQ4y8v7g2wdy7g8DbCUtkF2REy6mw&s",
+    "price": 37000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.58-inch IPS LCD, 90Hz",
+      "Processor": "Mediatek Helio G99",
+      "RAM": "6GB",
+      "Storage": "128GB",
+      "Main Camera": "50MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 46,
+    "name": "Xiaomi Redmi 10A",
+    "description": "A reliable entry-level phone with a large display and a massive battery to get you through the day.",
+    "category": "Mobiles",
+    "brand": "Xiaomi",
+    "image": "https://starcity.pk/wp-content/uploads/2023/05/Xiamoi-Redmi-10A.jpg",
+    "price": 28000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.53-inch IPS LCD",
+      "Processor": "Mediatek Helio G25",
+      "RAM": "4GB",
+      "Storage": "64GB",
+      "Main Camera": "13MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 47,
+    "name": "Xiaomi 11T Pro",
+    "description": "Cinemagic with 120W HyperCharge and a 108MP pro-grade camera. A flagship-level device for creators.",
+    "category": "Mobiles",
+    "brand": "Xiaomi",
+    "image": "https://i01.appmifile.com/webfile/globalimg/products/m/xiaomi-11t-pro/overview24-s2.png",
+    "price": 110000,
+    "featured": false,
+    "inStock": false,
+    "specifications": {
+      "Display": "6.67-inch AMOLED, 120Hz",
+      "Processor": "Snapdragon 888 5G",
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Main Camera": "108MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 48,
+    "name": "Xiaomi Redmi 9C",
+    "description": "An AI triple camera and a large 6.53\" HD+ display make this a great budget-friendly choice.",
+    "category": "Mobiles",
+    "brand": "Xiaomi",
+    "image": "https://images.deliveryhero.io/image/darsktores-pk/7198094332711.JPG?height=480",
+    "price": 22000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.53-inch IPS LCD",
+      "Processor": "Mediatek Helio G35",
+      "RAM": "3GB",
+      "Storage": "64GB",
+      "Main Camera": "13MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 49,
+    "name": "Xiaomi Poco C40",
+    "description": "An ultra-large display and a 6000mAh battery for an immersive entertainment experience that lasts.",
+    "category": "Mobiles",
+    "brand": "Xiaomi",
+    "image": "https://i02.appmifile.com/mi-com-product/fly-birds/m/poco-c40/s1.png",
+    "price": 26000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.71-inch IPS LCD",
+      "Processor": "JLQ JR510",
+      "RAM": "4GB",
+      "Storage": "64GB",
+      "Main Camera": "13MP",
+      "Battery": "6000mAh"
+    }
+  },
+  {
+    "id": 50,
+    "name": "Xiaomi Mi 11 Lite",
+    "description": "Show your style with this feather-light and ultra-thin phone, featuring a 90Hz AMOLED display and great performance.",
+    "category": "Mobiles",
+    "brand": "Xiaomi",
+    "image": "https://i01.appmifile.com/v1/MI_18455B3E4DA706226CF7535A58E875F0267/pms_1666344576.19921284.png",
+    "price": 60000,
+    "featured": false,
+    "inStock": false,
+    "specifications": {
+      "Display": "6.55-inch AMOLED, 90Hz",
+      "Processor": "Snapdragon 732G",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "64MP",
+      "Battery": "4250mAh"
+    }
+  },
+  {
+    "id": 51,
+    "name": "Xiaomi Redmi 10",
+    "description": "The Adventurer. Features a 50MP AI quad camera, 90Hz FHD+ display, and a powerful Helio G88 processor.",
+    "category": "Mobiles",
+    "brand": "Xiaomi",
+    "image": "https://propakistani.pk/price/wp-content/uploads/2021/09/Xiaomi-Redmi-10-Prime-price.png",
+    "price": 33000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.5-inch LCD, 90Hz",
+      "Processor": "Mediatek Helio G88",
+      "RAM": "6GB",
+      "Storage": "128GB",
+      "Main Camera": "50MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 52,
+    "name": "Xiaomi Redmi Note 9S",
+    "description": "Power to win with the Snapdragon 720G processor and a symmetrical design with a Tiny DotDisplay.",
+    "category": "Mobiles",
+    "brand": "Xiaomi",
+    "image": "https://i01.appmifile.com/webfile/globalimg/products/pc/redmi-note-9s/index_16.jpg",
+    "price": 40000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.67-inch IPS LCD",
+      "Processor": "Snapdragon 720G",
+      "RAM": "6GB",
+      "Storage": "128GB",
+      "Main Camera": "48MP",
+      "Battery": "5020mAh"
+    }
+  },
+  {
+    "id": 53,
+    "name": "Oppo Reno 10 Pro 5G",
+    "description": "The Portrait Expert. Capture pro-level portraits with its telephoto portrait camera and enjoy a flagship-level design.",
+    "category": "Mobiles",
+    "brand": "Oppo",
+    "image": "https://rukminim2.flixcart.com/image/704/844/xif0q/mobile/l/p/w/-original-imagtcrvtbch8snk.jpeg?q=90&crop=false",
+    "price": 140000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.7-inch AMOLED, 120Hz",
+      "Processor": "Snapdragon 778G 5G",
+      "RAM": "12GB",
+      "Storage": "256GB",
+      "Main Camera": "50MP",
+      "Battery": "4600mAh"
+    }
+  },
+  {
+    "id": 54,
+    "name": "Oppo A77s",
+    "description": "A stylish phone with a glowing design, 50MP AI camera, and 33W SUPERVOOC charging.",
+    "category": "Mobiles",
+    "brand": "Oppo",
+    "image": "https://www.oppo.com/content/dam/oppo/in/mkt/smartphone/a-series/a77s/v5/1080_1920.jpg",
+    "price": 62000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.56-inch IPS LCD, 90Hz",
+      "Processor": "Snapdragon 680",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "50MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 55,
+    "name": "Oppo A57",
+    "description": "A budget-friendly device with a large battery, fast charging, and a premium-feeling design.",
+    "category": "Mobiles",
+    "brand": "Oppo",
+    "image": "https://f.nooncdn.com/products/v1686132007/N53342508A_1.jpg",
+    "price": 45000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.56-inch IPS LCD",
+      "Processor": "Mediatek Helio G35",
+      "RAM": "4GB",
+      "Storage": "64GB",
+      "Main Camera": "13MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 56,
+    "name": "Oppo Reno 8 Pro",
+    "description": "The Portrait Expert with MariSilicon X Imaging NPU, delivering ultra-clear night portraits.",
+    "category": "Mobiles",
+    "brand": "Oppo",
+    "image": "https://techprice.pk/wp-content/uploads/2024/01/OPPO-Reno-8-Pro-Price-in-Pakistan-1.webp",
+    "price": 160000,
+    "featured": false,
+    "inStock": false,
+    "specifications": {
+      "Display": "6.7-inch AMOLED, 120Hz",
+      "Processor": "Mediatek Dimensity 8100-Max",
+      "RAM": "12GB",
+      "Storage": "256GB",
+      "Main Camera": "50MP",
+      "Battery": "4500mAh"
+    }
+  },
+  {
+    "id": 57,
+    "name": "Oppo A17",
+    "description": "Premium leather-feel design with a 50MP AI camera and a long-lasting 5000mAh battery.",
+    "category": "Mobiles",
+    "brand": "Oppo",
+    "image": "https://pk-live-21.slatic.net/kf/S95c846911b404b1b90f027eb87cb5e54Y.jpg",
+    "price": 38000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.56-inch IPS LCD",
+      "Processor": "Mediatek Helio G35",
+      "RAM": "4GB",
+      "Storage": "64GB",
+      "Main Camera": "50MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 58,
+    "name": "Oppo F19 Pro",
+    "description": "Flaunt your creativity with AI Color Portrait Video and a sleek, ultra-thin design.",
+    "category": "Mobiles",
+    "brand": "Oppo",
+    "image": "https://www.oppo.com/content/dam/oppo/product-asset-library/darwin/f19-pro-overview-v3/v1/assets/kv-south-africa-phone-fd61a8.png.webp",
+    "price": 50000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.43-inch Super AMOLED",
+      "Processor": "Mediatek Helio P95",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "48MP",
+      "Battery": "4310mAh"
+    }
+  },
+  {
+    "id": 59,
+    "name": "Oppo Reno 6 Pro",
+    "description": "Capture cinematic bokeh flare portraits and enjoy flagship-level performance with the Snapdragon 870.",
+    "category": "Mobiles",
+    "brand": "Oppo",
+    "image": "https://whatsmobile.com.pk/wp-content/uploads/2022/02/Untitled-design-13.png",
+    "price": 110000,
+    "featured": false,
+    "inStock": false,
+    "specifications": {
+      "Display": "6.55-inch AMOLED, 90Hz",
+      "Processor": "Snapdragon 870 5G",
+      "RAM": "12GB",
+      "Storage": "256GB",
+      "Main Camera": "50MP",
+      "Battery": "4500mAh"
+    }
+  },
+  {
+    "id": 60,
+    "name": "Oppo A96",
+    "description": "A reliable device with a punch-hole display, 33W fast charging, and a glow design that resists scratches and fingerprints.",
+    "category": "Mobiles",
+    "brand": "Oppo",
+    "image": "https://propakistani.pk/price/wp-content/uploads/2022/03/Oppo-A96-price.png",
+    "price": 54000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.59-inch IPS LCD, 90Hz",
+      "Processor": "Snapdragon 680",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "50MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 61,
+    "name": "Oppo A54",
+    "description": "A dependable phone with a 5000mAh battery, 18W fast charge, and a sleek 3D curved body.",
+    "category": "Mobiles",
+    "brand": "Oppo",
+    "image": "https://www.electrogas.pk/cdn/shop/files/Oppo-A54-4GB-128GB-1.jpg?v=1698177053&width=533",
+    "price": 35000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.51-inch IPS LCD",
+      "Processor": "Mediatek Helio P35",
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Main Camera": "13MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 62,
+    "name": "Oppo Find X5 Pro",
+    "description": "Hasselblad camera for mobile, futuristic design, and powerful performance with the Snapdragon 8 Gen 1.",
+    "category": "Mobiles",
+    "brand": "Oppo",
+    "image": "https://g-mart.pk/wp-content/uploads/Oppo-Find-X5-Pro-438x593.jpg",
+    "price": 180000,
+    "featured": false,
+    "inStock": false,
+    "specifications": {
+      "Display": "6.7-inch LTPO2 AMOLED, 120Hz",
+      "Processor": "Snapdragon 8 Gen 1",
+      "RAM": "12GB",
+      "Storage": "256GB",
+      "Main Camera": "50MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 63,
+    "name": "Oppo A16e",
+    "description": "A slim and light phone with a big battery, perfect for essential tasks and on-the-go entertainment.",
+    "category": "Mobiles",
+    "brand": "Oppo",
+    "image": "https://www.oppo.com/content/dam/oppo/product-asset-library/a/a16e/overview2/v1/assets/night-black_phone_m-23a994.jpg.webp",
+    "price": 28000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.52-inch IPS LCD",
+      "Processor": "Mediatek Helio P22",
+      "RAM": "4GB",
+      "Storage": "64GB",
+      "Main Camera": "13MP",
+      "Battery": "4230mAh"
+    }
+  },
+  {
+    "id": 64,
+    "name": "Oppo Reno 5",
+    "description": "Capture life together with Dual-view video and enjoy an ultra-slim body with 65W SuperVOOC 2.0 charging.",
+    "category": "Mobiles",
+    "brand": "Oppo",
+    "image": "https://www.assaish.pk/image/cache/catalog/1_phone/o9-764x800.jpg",
+    "price": 55000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.4-inch AMOLED, 90Hz",
+      "Processor": "Snapdragon 720G",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "64MP",
+      "Battery": "4310mAh"
+    }
+  },
+  {
+    "id": 65,
+    "name": "Oppo A15s",
+    "description": "A large screen to immerse yourself in, and an AI triple camera to capture all your favorite moments.",
+    "category": "Mobiles",
+    "brand": "Oppo",
+    "image": "https://img.lazcdn.com/g/p/c928c435bed2b230412f956d00e5a34a.jpg_720x720q80.jpg",
+    "price": 29000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.52-inch IPS LCD",
+      "Processor": "Mediatek Helio P35",
+      "RAM": "4GB",
+      "Storage": "64GB",
+      "Main Camera": "13MP",
+      "Battery": "4230mAh"
+    }
+  },
+  {
+    "id": 66,
+    "name": "Oppo A76",
+    "description": "A stylish phone with 33W fast charging and a 90Hz punch-hole display for a smooth viewing experience.",
+    "category": "Mobiles",
+    "brand": "Oppo",
+    "image": "https://younismobile.com/cdn/shop/products/OPPO-A96-5G-2.jpg?v=1646300972",
+    "price": 47000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.56-inch IPS LCD, 90Hz",
+      "Processor": "Snapdragon 680",
+      "RAM": "6GB",
+      "Storage": "128GB",
+      "Main Camera": "13MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 67,
+    "name": "Oppo F17 Pro",
+    "description": "Ultra-sleek design with AI color portrait mode, making your photos pop.",
+    "category": "Mobiles",
+    "brand": "Oppo",
+    "image": "https://spec.pk/wp-content/uploads/2022/10/Oppo-F17-Pro-blue-price-in-pakistan-by-MobileOye.pk_-1.jpg",
+    "price": 45000,
+    "featured": false,
+    "inStock": false,
+    "specifications": {
+      "Display": "6.43-inch Super AMOLED",
+      "Processor": "Mediatek Helio P95",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "48MP",
+      "Battery": "4015mAh"
+    }
+  },
+  {
+    "id": 68,
+    "name": "Vivo V29 5G",
+    "description": "Aura Light Portrait 2.0 for studio-quality portraits. A slim and elegant design with a 120Hz AMOLED display.",
+    "category": "Mobiles",
+    "brand": "Vivo",
+    "image": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1694786862580/7daa6438d2c6031e92392e5f9eb05cc1.png",
+    "price": 159000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.78-inch AMOLED, 120Hz",
+      "Processor": "Snapdragon 778G 5G",
+      "RAM": "12GB",
+      "Storage": "256GB",
+      "Main Camera": "50MP with OIS",
+      "Battery": "4600mAh"
+    }
+  },
+  {
+    "id": 69,
+    "name": "Vivo Y22",
+    "description": "A budget-friendly phone with a 50MP main camera, a large battery, and a stylish design.",
+    "category": "Mobiles",
+    "brand": "Vivo",
+    "image": "https://static-01.daraz.pk/p/409b940310991bd003139cf8c5217192.jpg",
+    "price": 45000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.55-inch IPS LCD",
+      "Processor": "Mediatek Helio G85",
+      "RAM": "4GB",
+      "Storage": "64GB",
+      "Main Camera": "50MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 70,
+    "name": "Vivo Y36",
+    "description": "Experience powerful performance with 8GB of extended RAM, a 50MP camera, and 44W fast charging.",
+    "category": "Mobiles",
+    "brand": "Vivo",
+    "image": "https://www.mega.pk/items_images/Vivo+Y36+8GB+RAM+256GB+Storage+PTA+Approved+Price+in+Pakistan%2C+Specifications%2C+Features_-_24944.webp",
+    "price": 55000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.64-inch IPS LCD",
+      "Processor": "Snapdragon 680",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "50MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 71,
+    "name": "Vivo V25e",
+    "description": "A color-changing design that shifts with the light. Capture stunning night portraits with the 64MP OIS camera.",
+    "category": "Mobiles",
+    "brand": "Vivo",
+    "image": "https://www.vivoglobal.ph/wp-content/uploads/2023/01/v25-002-mb.png",
+    "price": 80000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.44-inch AMOLED, 90Hz",
+      "Processor": "Mediatek Helio G99",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "64MP with OIS",
+      "Battery": "4500mAh"
+    }
+  },
+  {
+    "id": 72,
+    "name": "Vivo Y02s",
+    "description": "A slim and stylish entry-level phone with a long-lasting battery, perfect for daily use.",
+    "category": "Mobiles",
+    "brand": "Vivo",
+    "image": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/product/1661342058972/zip/img/webp/png-section1-kv-mb.jpg.webp",
+    "price": 33000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.51-inch IPS LCD",
+      "Processor": "Mediatek Helio P35",
+      "RAM": "3GB",
+      "Storage": "32GB",
+      "Main Camera": "5MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 73,
+    "name": "Vivo X80",
+    "description": "Co-engineered with ZEISS, this flagship phone offers extraordinary imaging capabilities and powerful performance.",
+    "category": "Mobiles",
+    "brand": "Vivo",
+    "image": "https://www.mega.pk/items_images/Vivo+X80+12GB+Ram+256GB+Storage+5G+PTA+Approved+Price+in+Pakistan%2C+Specifications%2C+Features_-_23369.webp",
+    "price": 160000,
+    "featured": false,
+    "inStock": false,
+    "specifications": {
+      "Display": "6.78-inch AMOLED, 120Hz",
+      "Processor": "Mediatek Dimensity 9000",
+      "RAM": "12GB",
+      "Storage": "256GB",
+      "Main Camera": "50MP (ZEISS optics)",
+      "Battery": "4500mAh"
+    }
+  },
+  {
+    "id": 74,
+    "name": "Vivo Y55",
+    "description": "A stylish and powerful 5G phone with a sleek design and a capable camera system.",
+    "category": "Mobiles",
+    "brand": "Vivo",
+    "image": "https://fonezone.me/cdn/shop/files/Untitled_2_a6ab8cff-267d-482a-8c1f-42d4f96e1a5a.jpg?v=1742197238",
+    "price": 60000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.44-inch AMOLED",
+      "Processor": "Snapdragon 680",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "50MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 75,
+    "name": "Vivo V23 5G",
+    "description": "India's first color-changing phone. Capture stunning selfies with the 50MP Eye AF Dual Selfie camera.",
+    "category": "Mobiles",
+    "brand": "Vivo",
+    "image": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/product/1640862986575/zip/img/webp/section1-kv-mb.jpg.webp",
+    "price": 90000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.44-inch AMOLED, 90Hz",
+      "Processor": "Mediatek Dimensity 920",
+      "RAM": "12GB",
+      "Storage": "256GB",
+      "Front Camera": "50MP + 8MP",
+      "Battery": "4200mAh"
+    }
+  },
+  {
+    "id": 76,
+    "name": "Vivo Y21T",
+    "description": "A powerful budget phone with the Snapdragon 680 processor and a large 5000mAh battery.",
+    "category": "Mobiles",
+    "brand": "Vivo",
+    "image": "https://www.vivoglobal.ph/wp-content/uploads/2022/04/vivo-Y21T-specs-1024x1024.jpg",
+    "price": 40000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.51-inch IPS LCD",
+      "Processor": "Snapdragon 680",
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Main Camera": "50MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 77,
+    "name": "Vivo Y33s",
+    "description": "A slim and trendy phone with a massive 50MP main camera and a powerful Helio G80 processor.",
+    "category": "Mobiles",
+    "brand": "Vivo",
+    "image": "https://propakistani.pk/wp-content/uploads/2021/08/Vivo-Y33s-e1629786576923.jpg",
+    "price": 42000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.58-inch IPS LCD",
+      "Processor": "Mediatek Helio G80",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "50MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 78,
+    "name": "Vivo X70 Pro",
+    "description": "Photography redefined with ZEISS optics and Ultra-Sensing Gimbal Camera for incredibly stable shots.",
+    "category": "Mobiles",
+    "brand": "Vivo",
+    "image": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1633076047763/ad1f7a3ac610bfbb5b0393c0391585e8.png",
+    "price": 130000,
+    "featured": false,
+    "inStock": false,
+    "specifications": {
+      "Display": "6.56-inch AMOLED, 120Hz",
+      "Processor": "Mediatek Dimensity 1200V",
+      "RAM": "12GB",
+      "Storage": "256GB",
+      "Main Camera": "50MP (ZEISS optics)",
+      "Battery": "4450mAh"
+    }
+  },
+  {
+    "id": 79,
+    "name": "Vivo Y15s",
+    "description": "An entry-level device with a large Halo FullView Display and a Side-Mounted Fingerprint Scanner.",
+    "category": "Mobiles",
+    "brand": "Vivo",
+    "image": "https://www.shopaholic.pk/cdn/shop/files/vivo-y15s-main-image-final_f42a9bcc-42e1-4961-8bcc-7ff721ec704a.webp?v=1744364691",
+    "price": 27000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.51-inch IPS LCD",
+      "Processor": "Mediatek Helio P35",
+      "RAM": "3GB",
+      "Storage": "32GB",
+      "Main Camera": "13MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 80,
+    "name": "Vivo V21",
+    "description": "A 44MP OIS selfie camera ensures your vlogs and selfies are always sharp and clear, even in low light.",
+    "category": "Mobiles",
+    "brand": "Vivo",
+    "image": "https://spec.pk/wp-content/uploads/2022/09/V21-1-600x600.png",
+    "price": 55000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.44-inch AMOLED, 90Hz",
+      "Processor": "Mediatek Dimensity 800U",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Front Camera": "44MP with OIS",
+      "Battery": "4000mAh"
+    }
+  },
+  {
+    "id": 81,
+    "name": "Vivo Y20s",
+    "description": "A reliable phone with a long-lasting battery and a triple macro camera setup.",
+    "category": "Mobiles",
+    "brand": "Vivo",
+    "image": "https://static-01.daraz.pk/p/d7b5dd1eec409b30c3ba58d5fa5c794c.jpg",
+    "price": 32000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.51-inch IPS LCD",
+      "Processor": "Snapdragon 460",
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Main Camera": "13MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 82,
+    "name": "Vivo S1 Pro",
+    "description": "A unique diamond-shaped camera module and a vibrant Super AMOLED display.",
+    "category": "Mobiles",
+    "brand": "Vivo",
+    "image": "https://www.techjuice.pk/portal/wp-content/uploads/2025/04/Vivo-S1-Pro.jpg",
+    "price": 40000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.38-inch Super AMOLED",
+      "Processor": "Snapdragon 665",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "48MP",
+      "Battery": "4500mAh"
+    }
+  },
+  {
+    "id": 83,
+    "name": "Tecno Spark 10 Pro",
+    "description": "A budget phone that shines with a 32MP glowing selfie camera and a stylish design.",
+    "category": "Mobiles",
+    "brand": "Tecno",
+    "image": "https://d13pvy8xd75yde.cloudfront.net/global/phones/spark10pro-new/images/m/1.png",
+    "price": 38000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.8-inch IPS LCD, 90Hz",
+      "Processor": "Mediatek Helio G88",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "50MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 84,
+    "name": "Tecno Camon 20 Pro",
+    "description": "A unique puzzle design and a 64MP RGBW sensor for brilliant night portraits.",
+    "category": "Mobiles",
+    "brand": "Tecno",
+    "image": "https://www.giztop.com/media/catalog/product/cache/97cc1143d2e20f2b0c8ea91aaa12053c/t/e/tecno_camon_20_pro.jpg",
+    "price": 45000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.67-inch AMOLED, 120Hz",
+      "Processor": "Mediatek Helio G99",
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Main Camera": "64MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 85,
+    "name": "Tecno Pova 4",
+    "description": "A gaming monster with a massive 6000mAh battery, Helio G99 processor, and a panther-engine design.",
+    "category": "Mobiles",
+    "brand": "Tecno",
+    "image": "https://spec.pk/wp-content/uploads/2023/02/Tecno-Pova-4.jpg",
+    "price": 42000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.82-inch IPS LCD, 90Hz",
+      "Processor": "Mediatek Helio G99",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Main Camera": "50MP",
+      "Battery": "6000mAh"
+    }
+  },
+  {
+    "id": 86,
+    "name": "Tecno Pop 7",
+    "description": "An affordable and reliable smartphone with a large display and long-lasting battery for everyday needs.",
+    "category": "Mobiles",
+    "brand": "Tecno",
+    "image": "https://m.media-amazon.com/images/I/71Ji0XFL2lL.jpg",
+    "price": 25000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.6-inch IPS LCD",
+      "Processor": "Unisoc SC9863A",
+      "RAM": "2GB",
+      "Storage": "64GB",
+      "Main Camera": "8MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 87,
+    "name": "Tecno Spark 8C",
+    "description": "A budget-friendly device with memory fusion for extra RAM and a 90Hz display.",
+    "category": "Mobiles",
+    "brand": "Tecno",
+    "image": "https://nogkart.com/wp-content/uploads/2023/10/1-88.jpg",
+    "price": 28000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.6-inch IPS LCD, 90Hz",
+      "Processor": "Unisoc T606",
+      "RAM": "4GB",
+      "Storage": "128GB",
+      "Main Camera": "13MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 88,
+    "name": "Tecno Camon 19 Neo",
+    "description": "The 0.98mm slimmest bezel and a 48MP bright night portrait camera make this a stylish choice.",
+    "category": "Mobiles",
+    "brand": "Tecno",
+    "image": "https://images.priceoye.pk/tecno-camon-19-neo-pakistan-priceoye-0wu2d-500x500.webp",
+    "price": 35000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.8-inch IPS LCD",
+      "Processor": "Mediatek Helio G85",
+      "RAM": "6GB",
+      "Storage": "128GB",
+      "Main Camera": "48MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 89,
+    "name": "Tecno Pova Neo 2",
+    "description": "Unleash your power with a massive 7000mAh battery, the largest in its class.",
+    "category": "Mobiles",
+    "brand": "Tecno",
+    "image": "https://spec.pk/wp-content/uploads/2023/02/Tecno-Pova-Neo-2.jpg",
+    "price": 35000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.82-inch IPS LCD, 90Hz",
+      "Processor": "Mediatek Helio G85",
+      "RAM": "6GB",
+      "Storage": "128GB",
+      "Main Camera": "16MP",
+      "Battery": "7000mAh"
+    }
+  },
+  {
+    "id": 90,
+    "name": "Tecno Spark Go 2023",
+    "description": "An affordable phone with a large display, rear fingerprint sensor, and a modern design.",
+    "category": "Mobiles",
+    "brand": "Tecno",
+    "image": "https://inovi.pk/wp-content/uploads/2023/11/sparkgo2023.jpg",
+    "price": 27000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.6-inch IPS LCD",
+      "Processor": "Mediatek Helio A22",
+      "RAM": "3GB",
+      "Storage": "64GB",
+      "Main Camera": "13MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 91,
+    "name": "Tecno Camon 18 Premier",
+    "description": "Gimbal camera stabilization for ultra-steady videos and a sleek design.",
+    "category": "Mobiles",
+    "brand": "Tecno",
+    "image": "https://images.priceoye.pk/tecno-camon-18-premier-pakistan-priceoye-murer-270x270.webp",
+    "price": 60000,
+    "featured": false,
+    "inStock": false,
+    "specifications": {
+      "Display": "6.7-inch AMOLED, 120Hz",
+      "Processor": "Mediatek Helio G96",
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Main Camera": "64MP",
+      "Battery": "4750mAh"
+    }
+  },
+  {
+    "id": 92,
+    "name": "Tecno Phantom X",
+    "description": "A premium device with a curved AMOLED display, a 50MP main camera, and an elegant design.",
+    "category": "Mobiles",
+    "brand": "Tecno",
+    "image": "https://d13pvy8xd75yde.cloudfront.net/global/phones/be80a023898eb6e3b266bfa4de6d895c.png",
+    "price": 70000,
+    "featured": false,
+    "inStock": false,
+    "specifications": {
+      "Display": "6.7-inch Super AMOLED, 90Hz",
+      "Processor": "Mediatek Helio G95",
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Main Camera": "50MP",
+      "Battery": "4700mAh"
+    }
+  },
+  {
+    "id": 93,
+    "name": "Tecno Spark 7T",
+    "description": "A huge 6000mAh battery and a 48MP AI dual camera in a budget-friendly package.",
+    "category": "Mobiles",
+    "brand": "Tecno",
+    "image": "https://www.whatamobile.com.pk/wp-content/uploads/2024/04/Spark-7Pro-600x534.jpg",
+    "price": 25000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.52-inch IPS LCD",
+      "Processor": "Mediatek Helio G35",
+      "RAM": "4GB",
+      "Storage": "64GB",
+      "Main Camera": "48MP",
+      "Battery": "6000mAh"
+    }
+  },
+  {
+    "id": 94,
+    "name": "Tecno Pova 2",
+    "description": "A gaming phone with a massive 7000mAh battery, designed for long hours of entertainment.",
+    "category": "Mobiles",
+    "brand": "Tecno",
+    "image": "https://d13pvy8xd75yde.cloudfront.net/global/phones/POVA2/new/1080_1597-m.png",
+    "price": 30000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.9-inch IPS LCD",
+      "Processor": "Mediatek Helio G85",
+      "RAM": "6GB",
+      "Storage": "128GB",
+      "Main Camera": "48MP",
+      "Battery": "7000mAh"
+    }
+  },
+  {
+    "id": 95,
+    "name": "Tecno Spark 6 Go",
+    "description": "An entry-level phone with a large display and a long-lasting battery, perfect for basic use.",
+    "category": "Mobiles",
+    "brand": "Tecno",
+    "image": "https://mobilemall.pk/public_html/images/gallery/tecno-spark-6-go-sp.jpg",
+    "price": 20000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.52-inch IPS LCD",
+      "Processor": "Mediatek Helio A25",
+      "RAM": "4GB",
+      "Storage": "64GB",
+      "Main Camera": "13MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 96,
+    "name": "Tecno Camon 17 Pro",
+    "description": "Capture clear selfies with the 48MP front camera and enjoy a smooth experience with the 90Hz display.",
+    "category": "Mobiles",
+    "brand": "Tecno",
+    "image": "https://spec.pk/wp-content/uploads/2023/02/Tecno-Camon-17-Pro.jpg",
+    "price": 32000,
+    "featured": false,
+    "inStock": false,
+    "specifications": {
+      "Display": "6.8-inch IPS LCD, 90Hz",
+      "Processor": "Mediatek Helio G95",
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Main Camera": "64MP",
+      "Battery": "5000mAh"
+    }
+  },
+  {
+    "id": 97,
+    "name": "Tecno Pop 5 Pro",
+    "description": "A super battery champ with 6000mAh, ensuring you stay connected all day long.",
+    "category": "Mobiles",
+    "brand": "Tecno",
+    "image": "https://d13pvy8xd75yde.cloudfront.net/global/phones/POP5pro/1-mobile.jpg",
+    "price": 22000,
+    "featured": false,
+    "inStock": true,
+    "specifications": {
+      "Display": "6.52-inch IPS LCD",
+      "Processor": "Mediatek Helio A22",
+      "RAM": "3GB",
+      "Storage": "32GB",
+      "Main Camera": "8MP",
+      "Battery": "6000mAh"
+    }
+  }
+]
